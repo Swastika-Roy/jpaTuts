@@ -1,0 +1,13 @@
+--insert into product_table (price,quantity,sku,title_x)values
+--(7,8,"fish","animal"),
+--(10,15,"chicken","Animal"),
+--(15,6,"stroberry","Fruit");
+--(3,6,"ganja","pop-seed"),
+--(5,9,"sutta","tobacco"),(7,9,"apple","fruit");
+--(5,9,"dahi","milk"),
+--(6,7,"roti","chapati");
+--(1,12,"Raita","Biriyani"),
+--(4,87,"cookies","biscuit"),
+--(5,6,"coke","drink"),
+--(7,8,"samosa","fastfood"),
+--(6,86,"fish","non_veg");
